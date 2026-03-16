@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Job Application Form</title>
+</head>
+
+<body>
+<form>
+<h2>Job Registration Form</h2>
+<fieldset>
+<legend>Personal Information</legend>
+<p>
+<label for="name">Full Name:</label><br>
+<input type="text" id="name" placeholder="Name" required>
+</p>
+<p>
+<label for="email">Email:</label><br>
+<input type="email" id="email" placeholder="Email" required>
+</p>
+<p>
+<label for="phone">Phone Number:</label><br>
+<input type="phonenumber" id="phone" placeholder="phone Number" required>
+</p>
+</fieldset>
+
+<br>
+
+<fieldset>
+<legend>Job Details</legend>
+<p>
+<label for="position">Position Applied:</label><br>
+<select id="position" name="position" required>
+<option>Web Developer</option>
+<option>Software Developer</option>
+<option>UI/UX Designer</option>
+<option>Data Analyst</option>
+<option>Video Editor</option>
+<option>AI Engineer</option>
+<option>Full Stack Developer</option>
+
+<br>
+
+</select>
+</p>
+<p>
+<label for="experience">Experience Level:</label><br>
+<input type="range" id="experience" placeholder="experience" min="0" max="10" required>
+</p>
+</fieldset>
+
+<br>
+
+<fieldset>
+<legend>Upload Resume</legend>
+<p>
+<label for="resume">Upload Resume:</label><br>
+<input type="file" id="resume" name="resume" required>
+</p>
+</fieldset>
+<br>
+<fieldset>
+<legend>Additional Information</legend>
+<p>
+<label for="message">Why should we hire you?</label><br>
+<textarea id="message" name="message" rows="5" cols="40"></textarea>
+</p>
+</fieldset>
+
+<p>
+<input type="Submit" style="background-color: rgb(14, 70, 23); color: #f8f6f6;">
+<input type="reset" value="Reset Form">
+</p>
+</form>
+</body>
+</html>

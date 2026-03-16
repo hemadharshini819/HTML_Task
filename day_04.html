@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Registration Form</title>
+</head>
+<body>
+    <fieldset>
+            <legend>Registration Page</legend>
+            <br>
+<form>
+    <p>
+        <label for="name" >Full Name:</label><br>
+        <input type="text" placeholder="Name" required>
+    </p>
+    <p>
+        <label for="email">Email:</label><br>
+        <input type="text" placeholder="Email" required>
+    </p>
+    <p>
+        <label for="password">Password:</label><br>
+        <input type="password" placeholder="password" required>
+    </p>
+    <p>
+        <label for="age">Age:</label><br>
+        <input type="number" placeholder="Age" required>
+    </p>
+
+    <p>
+        <label for="dob">Date of Birth:</label><br>
+        <input type="date" placeholder="Date" required>
+    </p>
+    <p>
+        <label>Gender:</label><br>
+        <input type="radio" name="gender" value="male"> Male
+        <input type="radio" name="gender" value="female"> Female
+    </p>
+    <p>
+        <label>Skills:</label><br>
+        <input type="checkbox" name="skill" value="html"> HTML
+        <input type="checkbox" name="skill" value="css"> CSS
+        <input type="checkbox" name="skill" value="javascript"> JavaScript
+    </p>
+    <p>
+        <label for="Course">Select Course:</label><br>
+        <select id="Course" name="Course">
+            <option>Web Development</option>
+            <option>Data Science</option>
+            <option>Artificial Intelligence</option>
+            <option>Cyber Security</option>
+            <option>Information Technology</option>
+            <option>Computer Science Engineering</option>
+            <option>Data Analysis</option>
+        </select>
+    </p>
+    <p>
+        <input type="Submit" style="background-color: rgb(14, 70, 23); color: #f8f6f6;">
+        <input type="reset" value="Reset">
+    </p>
+</form>
+</fieldset>
+</body>
+</html>
